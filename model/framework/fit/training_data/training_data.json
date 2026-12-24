@@ -1,0 +1,32 @@
+{
+  "eos_id": "eos3kcw",
+  "slug": "small-world-wuxi",
+  "task": "Sampling",
+  "subtask": "Similarity search",
+  "status": "unreleased",
+  "caveat": "Nothing is trained. The search runs on the public SmallWorld server; the WuXi library is a commercial catalogue with no public download.",
+  "licence_note": "No data is stored. No terms of use were found for the WuXi library (NOASSERTION in the October record).",
+  "label_origin": "none",
+  "negatives": "none",
+  "training_subset": "none",
+  "data_match": "none",
+  "libraries": [
+    {
+      "name": "wuxi-23q1",
+      "status": "unreleased",
+      "dataset_role": "search-library",
+      "dataset": "WuXi virtual library, SmallWorld map Wuxi-23Q1",
+      "n_compounds": 15184594675,
+      "label_type": "none",
+      "reason_code": "commercial",
+      "reason": "Commercial catalogue, searched on a remote server.",
+      "evidence": "model/framework/code/similarity.py, get_maps(), label Wuxi; https://sw.docking.org/search/maps lists wuxi_23Q1 with 15,184,594,675 entries (checked 2026-12-24)",
+      "confidence": "medium"
+    }
+  ],
+  "migration": {
+    "from": "October 2026 collection record (README and tables)",
+    "collected": "October 2026",
+    "converted": "2026-12-24"
+  }
+}
